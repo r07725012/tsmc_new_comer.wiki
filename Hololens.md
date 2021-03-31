@@ -1,7 +1,7 @@
-Reference
+HoloLens 2 工業版
 
-https://technews.tw/2019/02/28/microsoft-hololens-story/
-https://www.inside.com.tw/article/20591-Taiwan-microsoft-HoloLens-2-MR
-https://www.techbang.com/posts/22054-microsofts-virtual-reality-glasses-hololens-and-the-extent-of-what
-Hololens 開箱：https://kheresy.wordpress.com/2020/12/10/hololens-2-unboxing/
- 
+
+HoloLens 2工業版預計從2021年9月開始出貨，目前全球所有銷售HoloLens 2的市場即日起均可接受預購，定價為4,950美元
+
+https://mspoweruser.com/microsoft-hololens-2-industrial-edition-cost/
+https://www.digitimes.com.tw/iot/article.asp?cat=158&cat1=20&cat2=10&id=0000604097_31TLNYZOLD0BIC6S4W8B9
